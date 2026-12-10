@@ -14,7 +14,7 @@ export type IsolatedKey = (typeof ISOLATED_KEYS)[number];
 // エリア内の個別島ごとのコマ配置領域（svg座標・cx±rx, cy±ry の範囲）＋按分ウェイト
 // blob の座標系は IllustratedMap の実地図（Webメルカトル, 東経122.8〜125.6・北緯23.9〜25.3 を 320×176 に投影）。
 // 小島は島の上/すぐ横、石垣島・宮古島・西表島は近くの海上の「コマ置き場」（トレー）の範囲を指す
-// 比率は SimulationMap のボード盤（公式マップ）由来:
+// 比率は SimulationMap のボード盤（公式マップ）由来（SimulationMap.tsx は未使用のため削除済み。git 履歴を参照）:
 //  竹富町＝西表6/竹富2/波照間3/黒島2/小浜2(計15)、宮古は人口比で多良間・伊良部等にも配置
 // tourist: 観光客の配置ウェイト（ver4.0: 西表1・竹富1・石垣5・宮古島5 のみ。波照間・与那国・その他小島には置かない）
 export const SUB_ISLANDS: Record<AreaId, SubIsland[]> = {
